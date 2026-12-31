@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>听课与检索 · Agentic Stock</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f4ef;margin:0;color:#193b39;font:15px/1.75 "Microsoft Yahei",sans-serif}main{max-width:1200px;margin:auto;padding:20px}header,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:1px solid #c1ccc3;margin-bottom:18px;padding-bottom:12px}small,a{color:#136659}h1{font-size:25px;margin:0}h2{font-size:20px;line-height:1.55;margin:6px 0 14px}.grid{display:grid;grid-template-columns:315px 1fr;gap:18px}section,aside{background:white;border:1px solid #dbe3de;border-radius:14px;padding:18px;min-width:0}input,button,select{font:inherit;color:inherit;background:transparent;border:1px solid #c3d5cf;padding:6px 11px;border-radius:7px}input{width:100%}button,select{cursor:pointer}button:hover,button:focus-visible,#hits button.playing{background:#e5f3ec}#list,#hits{overflow:auto;scrollbar-width:thin}#list{max-height:calc(100vh - 240px)}#hits{max-height:calc(100vh - 345px);min-height:210px}#list button,#hits button{display:block;width:100%;text-align:left;border:0;margin:6px 0;padding:9px 12px}#list button.current{color:white;background:#156554}#hits b{color:#0f7262;font:600 14px Consolas,monospace;margin-right:12px}#hits button{border-bottom:1px solid #edf1ed}mark{background:#ffe7a8}audio{width:100%;height:44px}p{margin:9px 0;color:#647675;font-size:13px}#msg{color:#874621}footer{padding:10px;font-size:13px;color:#6a7773}@media(max-width:780px){main{padding:10px}.grid{grid-template-columns:1fr;gap:10px}#list{max-height:145px}#hits{max-height:44vh}section,aside{padding:12px}h2{font-size:17px}}
+</style>
+<main><header><h1>投资课堂 <small> / 本地回听</small></h1><span>小甲虫Li · 34 集定投　＋　4 个专题</span></header>
+<div class="grid"><aside><input type="search" id="q" aria-label="全文检索" placeholder="搜全部课程，如 最大回撤"><p id="count"></p><div id="list"></div></aside>
+<section><div class="row"><small id="author"></small><div><a id="notes">原始转写</a>　<a id="source" target="_blank" rel="noopener">原视频 ↗</a></div></div>
+<h2 id="name"></h2><audio id="audio" controls preload="metadata"></audio>
+<div class="row"><p>点击段落从该处播放。自动转写的数字、术语需听原音复核。</p><select id="speed" aria-label="播放速度"><option>1</option><option>1.25</option><option>1.5</option><option>1.75</option><option>2</option></select></div>
+<p id="msg"></p><div id="hits"></div></section></div>
+<footer>所有音频都从本项目读取。全文检索按原始字词匹配，遇到同音误识别可改搜更短的词。专有名词以来源说明和关键画面为准。</footer></main>
+<script>
+const data=__LECTURES__, $=k=>document.getElementById(k),audio=$('audio'),q=$('q');
+let current=0,term='',active=-1;
+function add(box,txt,action){let b=document.createElement('button');b.textContent=txt;b.onclick=action;box.append(b);return b}
+function menu(){
+ term=q.value.trim();let found=0,total=0;$('list').replaceChildren();
+ data.forEach((d,i)=>{const count=d.lines.filter(l=>l[2].toLowerCase().includes(term.toLowerCase())).length;
+ if(!count&&!d.title.toLowerCase().includes(term.toLowerCase()))return;
+ total+=count;found++;let b=add($('list'),d.title+(term?' · '+count:''),()=>select(i));b.dataset.i=i;if(i===current)b.className='current'});
+ $('count').textContent=term?found+' 个条目 · '+total+' 段命中':'全部 '+found+' 个条目 · 点选切换';
+}
+function play(t){$('msg').textContent='';audio.currentTime=t;audio.playbackRate=+$('speed').value;audio.play().catch(()=>{$('msg').textContent='请确认音频与目录仍在项目内，或用浏览器打开此页。'})}
+function show(){
+ let d=data[current];$('hits').replaceChildren();active=-1;
+ d.lines.forEach(([t,label,s])=>{let pos=s.toLowerCase().indexOf(term.toLowerCase());if(term&&pos<0&&!d.title.toLowerCase().includes(term.toLowerCase()))return;
+ let b=add($('hits'),'',()=>play(t));b.dataset.t=t;let tm=document.createElement('b');tm.textContent=label;b.append(tm);
+ if(term&&pos>=0){let m=document.createElement('mark');m.textContent=s.slice(pos,pos+term.length);b.append(s.slice(0,pos),m,s.slice(pos+term.length))}else b.append(s)});
+ $('hits').scrollTop=0;$('msg').textContent=$('hits').childElementCount?'':'本集无匹配段落，请在列表选其他集或清空搜索。';
+}
+function select(i){current=i;let d=data[i];$('name').textContent=d.title;$('author').textContent=d.author+'　·　'+d.duration;$('source').href=d.url;$('notes').href=d.folder+'/转写.txt';audio.src=d.folder+'/音频.m4a';audio.playbackRate=+$('speed').value;for(let b of $('list').children)b.className=+b.dataset.i===i?'current':'';show()}
+audio.ontimeupdate=()=>{let i=data[current].lines.findLastIndex(l=>l[0]<=audio.currentTime);if(i===active)return;active=i;for(let b of $('hits').children)b.classList.toggle('playing',i>=0&&+b.dataset.t===data[current].lines[i][0])};
+$('speed').onchange=()=>audio.playbackRate=+$('speed').value;
+q.oninput=()=>{menu();let b=$('list').firstElementChild;if(b&&![...$('list').children].some(x=>+x.dataset.i===current))select(+b.dataset.i);else show()};
+let id=data.findIndex(d=>d.folder.endsWith('/'+decodeURIComponent(location.hash.slice(1))));if(id>=0)current=id;
+menu();select(current)
+</script></html>
