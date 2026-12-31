@@ -22,17 +22,17 @@ ROOT_FILES = (
     "离线修复环境.cmd",
     "备份研究数据.cmd",
     "stock.cmd",
+    ".gitattributes",
+    ".gitignore",
     ".python-version",
     "pyproject.toml",
     "uv.lock",
     "README.md",
-    "验收.md",
-    "明早验收.md",
 )
 DIRECTORIES = {
     "stock": ("*.py", "*.json"),
     "tests": ("*.py",),
-    "tools": ("*.py",),
+    "tools": ("*.py", "*.css"),
     "web": ("*.js", "*.css", "*.html", "*.svg", "*.txt", "*.json", "LICENSE-*"),
     "skills": ("*.md",),
     "docs": ("*.md",),
@@ -59,6 +59,8 @@ def source_files():
             # The MCP venv is a private build artifact and must not enter a checkpoint.
             paths = root.glob(mask) if directory == "adapters/mcp" else root.rglob(mask)
             for path in paths:
+                if path == ROOT / "docs" / "开发进度.md":
+                    continue
                 if not path.is_file() or any(p.startswith(".") for p in path.relative_to(root).parts):
                     continue
                 if path.resolve() != path:
@@ -248,10 +250,14 @@ def final():
     )
     assert digest(ROOT / "backups" / backup["archive"]) == backup["sha256"]
     assert backup["identical"]["zip_files_via_http"] == len(reports)
-    for name in reports:
-        assert digest(ROOT / backup["restored"] / "reports" / name / "research.zip") == digest(
-            ROOT / "reports" / name / "research.zip"
-        )
+    # The verified restore is disposable. Recheck the retained archive after cleanup.
+    with ZipFile(ROOT / "backups" / backup["archive"]) as archived:
+        for name in reports:
+            expected = digest(ROOT / "reports" / name / "research.zip")
+            assert base.digest(archived.read(f"reports/{name}/research.zip")) == expected
+            restored = ROOT / backup["restored"]
+            if restored.is_dir():
+                assert digest(restored / "reports" / name / "research.zip") == expected
     out = {
         "checked": base.now(),
         "ok": True,

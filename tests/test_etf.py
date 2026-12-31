@@ -442,8 +442,18 @@ class StoreTests(unittest.TestCase):
         self.run_days("2024-01-02", "2024-01-02")
         result = self.automatic(AT, startup=True)
         self.assertEqual(result["requested"], 12)
-        self.assertEqual(etf.status()["queued"], 0)
-        self.assertEqual(etf.status()["markets"]["SH"]["missing"], [])
+        with patch.object(service, "now", return_value=AT):
+            current = etf.status()
+        self.assertEqual(current["queued"], 0)
+        self.assertEqual(current["markets"]["SH"]["missing"], [])
+        # An idle weekend adds no gaps. Only the following trading days are due.
+        with patch.object(service, "now", return_value=AT + timedelta(days=6)):
+            later = etf.status()
+        for market in ("SH", "SZ"):
+            self.assertEqual(
+                later["markets"][market]["missing"],
+                ["2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"],
+            )
 
     def test_pause_interrupts_next_page_and_resume_works(self):
         self.feed.data["SZ", DAY] = [("159770", "110"), ("159501", "80"), ("159500", "10")]

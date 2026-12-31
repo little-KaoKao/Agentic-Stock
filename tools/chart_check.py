@@ -4,7 +4,7 @@ import json
 import sys
 from datetime import datetime
 
-from browser_check import OUT, browser, inspect, screenshot
+from browser_check import OUT, TMP, browser, inspect, screenshot
 from playwright.sync_api import expect
 
 
@@ -129,6 +129,4 @@ if __name__ == "__main__":
         finally:
             print("errors", errors)
             if sys.exc_info()[0]:
-                p.screenshot(
-                    path=str(OUT.parents[1] / ".cache" / "work" / "chart-error.png"), full_page=True
-                )
+                p.screenshot(path=str(TMP / "chart-error.png"), full_page=True)

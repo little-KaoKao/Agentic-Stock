@@ -19,14 +19,14 @@ from stock import reports
 OUT = ROOT / "evidence" / "delivery" / "release.json"
 GUIDES = [
     "README.md",
-    "验收.md",
-    "明早验收.md",
     "docs/跨Agent使用.md",
     "docs/定投日对照.md",
     "docs/成交与净值.md",
     "docs/technical.md",
     "docs/判断统计.md",
 ]
+if (ROOT / "验收.md").is_file():
+    GUIDES.append("验收.md")
 LINK = re.compile(r"\]\((?:<([^>\n]+)>|([^\n)]+))\)")
 
 
