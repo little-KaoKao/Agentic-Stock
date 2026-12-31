@@ -28,6 +28,8 @@ ROOT_FILES = (
     "pyproject.toml",
     "uv.lock",
     "README.md",
+    "验收.md",
+    "明早验收.md",
 )
 DIRECTORIES = {
     "stock": ("*.py", "*.json"),
@@ -59,8 +61,6 @@ def source_files():
             # The MCP venv is a private build artifact and must not enter a checkpoint.
             paths = root.glob(mask) if directory == "adapters/mcp" else root.rglob(mask)
             for path in paths:
-                if path == ROOT / "docs" / "开发进度.md":
-                    continue
                 if not path.is_file() or any(p.startswith(".") for p in path.relative_to(root).parts):
                     continue
                 if path.resolve() != path:

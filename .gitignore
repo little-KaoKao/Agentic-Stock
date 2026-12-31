@@ -27,8 +27,6 @@ node_modules/
 !/evidence/licenses/PYTHON-NOTICES.txt
 !/evidence/licenses/verify.py
 /研究样例.html
-/验收.md
-/docs/开发进度.md
 /.codex/
 /.agents/
 /.aws/
