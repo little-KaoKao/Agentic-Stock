@@ -1,0 +1,33 @@
+{
+  "echarts": {
+    "version": "6.0.0",
+    "url": "https://registry.npmjs.org/echarts/-/echarts-6.0.0.tgz",
+    "integrity": "sha512-Tte/grDQRiETQP4xz3iZWSvoHrkCQtwqd6hs+mifXcjrCuo2iKWbajFObuLJVBlDIJlOzgQPd1hsaKt/3+OMkQ==",
+    "files": {
+      "echarts.min.js": "baa8dfe7e1d9336b98e8986ba7e20ea15e7cdbea1ef42a59d59478632fa45a1d",
+      "echarts-LICENSE.txt": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+      "echarts-NOTICE.txt": "dc0d9176413c3d96d0ac40b39b1dbb11e3043b7b010be560f5dfe66bd3774ae1"
+    },
+    "d3_license": {
+      "url": "https://raw.githubusercontent.com/apache/echarts/6.0.0/licenses/LICENSE-d3",
+      "sha256": "e1211892da0b0e0585b7aebe8f98c1274fba15bafe47fa1f4ee8a7a502c06304"
+    },
+    "zrender_license": {
+      "url": "https://raw.githubusercontent.com/ecomfe/zrender/6.0.0/LICENSE",
+      "sha256": "a681e9d183c72b4af4856935893805eb48c08f0f5a3f260203db7444c20fb98a"
+    }
+  },
+  "lucide": {
+    "version": "0.468.0",
+    "url": "https://registry.npmjs.org/lucide/-/lucide-0.468.0.tgz",
+    "integrity": "sha512-UFbgwji/ZnAV7iTTE4jujyTV7J95AILKyATDUrqOJrMcUGfXvGjw3c1mcuHZUX2oJfkrAGU9KoxkrLQk2jjtiA==",
+    "files": {
+      "lucide.min.js": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e",
+      "lucide-LICENSE.txt": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+    },
+    "feather_license": {
+      "url": "https://raw.githubusercontent.com/feathericons/feather/v4.29.2/LICENSE",
+      "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+    }
+  }
+}

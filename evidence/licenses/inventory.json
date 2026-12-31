@@ -1,0 +1,487 @@
+{
+  "project": "agentic-stock",
+  "version": "1.0.0",
+  "platform": "win32",
+  "venv_created_with_uv": "0.10.9",
+  "implementation": "CPython",
+  "python": "3.11.15",
+  "python_license_sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a",
+  "sqlite": "3.50.4",
+  "inputs_sha256": {
+    ".python-version": "db82937e1f1830581a9553c7814f5c5fcacb6dfdef8310b43e9a812c887acaf5",
+    "pyproject.toml": "91becf80e9f9f1d841e7e5955e5b53fbdb6cf7cdf50f1bfac5d1346ce09bae6e",
+    "uv.lock": "a4f54311ef46c72e047f782917c3d214abdbb9bf098dc2fb50abb63a730de96d",
+    "web/vendor/manifest.json": "b942b7b6e63bf98962d65f1c268410b2b7375ff8281a8ef9f6184178d9eafbb7"
+  },
+  "site_packages": ".venv/Lib/site-packages",
+  "python_packages": [
+    {
+      "name": "apscheduler",
+      "distribution": "APScheduler",
+      "group": "runtime-direct",
+      "locked": "3.11.4",
+      "installed": "3.11.4",
+      "required_by": [],
+      "release": "https://pypi.org/project/apscheduler/3.11.4/",
+      "license_expression": null,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "apscheduler-3.11.4.dist-info/licenses/LICENSE.txt": "6163f7987dfb38d6bc320ce2b70b2f02b862bc41126516d552ef1cd43247e758"
+      }
+    },
+    {
+      "name": "blinker",
+      "distribution": "blinker",
+      "group": "runtime-transitive",
+      "locked": "1.9.0",
+      "installed": "1.9.0",
+      "required_by": [
+        "flask"
+      ],
+      "release": "https://pypi.org/project/blinker/1.9.0/",
+      "license_expression": null,
+      "license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "blinker-1.9.0.dist-info/LICENSE.txt": "9eb73a1f38597a4aa17025d2ae1be3839624c795e985d4f0e9769ce29faca467"
+      }
+    },
+    {
+      "name": "click",
+      "distribution": "click",
+      "group": "runtime-transitive",
+      "locked": "8.5.1",
+      "installed": "8.5.1",
+      "required_by": [
+        "flask"
+      ],
+      "release": "https://pypi.org/project/click/8.5.1/",
+      "license_expression": "BSD-3-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "click-8.5.1.dist-info/licenses/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+      }
+    },
+    {
+      "name": "colorama",
+      "distribution": "colorama",
+      "group": "dev-transitive",
+      "locked": "0.4.6",
+      "installed": "0.4.6",
+      "required_by": [
+        "pytest"
+      ],
+      "release": "https://pypi.org/project/colorama/0.4.6/",
+      "license_expression": null,
+      "license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices_sha256": {
+        "colorama-0.4.6.dist-info/licenses/LICENSE.txt": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+      }
+    },
+    {
+      "name": "defusedxml",
+      "distribution": "defusedxml",
+      "group": "runtime-direct",
+      "locked": "0.7.1",
+      "installed": "0.7.1",
+      "required_by": [],
+      "release": "https://pypi.org/project/defusedxml/0.7.1/",
+      "license_expression": null,
+      "license": "PSFL",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "notices_sha256": {
+        "defusedxml-0.7.1.dist-info/LICENSE": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8"
+      }
+    },
+    {
+      "name": "et-xmlfile",
+      "distribution": "et_xmlfile",
+      "group": "runtime-transitive",
+      "locked": "2.0.0",
+      "installed": "2.0.0",
+      "required_by": [
+        "openpyxl"
+      ],
+      "release": "https://pypi.org/project/et-xmlfile/2.0.0/",
+      "license_expression": null,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "et_xmlfile-2.0.0.dist-info/AUTHORS.txt": "7f038029ea5463605dd2278d300099a381bce9e90dda83ccab2042346b6c8107",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.python": "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      }
+    },
+    {
+      "name": "flask",
+      "distribution": "Flask",
+      "group": "runtime-direct",
+      "locked": "3.1.3",
+      "installed": "3.1.3",
+      "required_by": [],
+      "release": "https://pypi.org/project/flask/3.1.3/",
+      "license_expression": "BSD-3-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "flask-3.1.3.dist-info/licenses/LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+      }
+    },
+    {
+      "name": "greenlet",
+      "distribution": "greenlet",
+      "group": "dev-transitive",
+      "locked": "3.5.6",
+      "installed": "3.5.6",
+      "required_by": [
+        "playwright"
+      ],
+      "release": "https://pypi.org/project/greenlet/3.5.6/",
+      "license_expression": "MIT AND PSF-2.0",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "greenlet-3.5.6.dist-info/licenses/LICENSE": "ab977b654605670319509481ece49198f405a129372ac38c96f51cd96c2f452e",
+        "greenlet-3.5.6.dist-info/licenses/LICENSE.PSF": "69efa689cc7aec7736236d3039c1d665e4b0c734a5bfea5abf633023abb2fff4"
+      }
+    },
+    {
+      "name": "iniconfig",
+      "distribution": "iniconfig",
+      "group": "dev-transitive",
+      "locked": "2.3.1",
+      "installed": "2.3.1",
+      "required_by": [
+        "pytest"
+      ],
+      "release": "https://pypi.org/project/iniconfig/2.3.1/",
+      "license_expression": "MIT",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "iniconfig-2.3.1.dist-info/licenses/LICENSE": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+      }
+    },
+    {
+      "name": "itsdangerous",
+      "distribution": "itsdangerous",
+      "group": "runtime-transitive",
+      "locked": "2.2.0",
+      "installed": "2.2.0",
+      "required_by": [
+        "flask"
+      ],
+      "release": "https://pypi.org/project/itsdangerous/2.2.0/",
+      "license_expression": null,
+      "license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices_sha256": {
+        "itsdangerous-2.2.0.dist-info/LICENSE.txt": "63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7"
+      }
+    },
+    {
+      "name": "jinja2",
+      "distribution": "Jinja2",
+      "group": "runtime-transitive",
+      "locked": "3.1.6",
+      "installed": "3.1.6",
+      "required_by": [
+        "flask"
+      ],
+      "release": "https://pypi.org/project/jinja2/3.1.6/",
+      "license_expression": null,
+      "license": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices_sha256": {
+        "jinja2-3.1.6.dist-info/licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+      }
+    },
+    {
+      "name": "markupsafe",
+      "distribution": "MarkupSafe",
+      "group": "runtime-transitive",
+      "locked": "3.0.4",
+      "installed": "3.0.4",
+      "required_by": [
+        "flask",
+        "jinja2",
+        "werkzeug"
+      ],
+      "release": "https://pypi.org/project/markupsafe/3.0.4/",
+      "license_expression": "BSD-3-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt": "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+      }
+    },
+    {
+      "name": "openpyxl",
+      "distribution": "openpyxl",
+      "group": "runtime-direct",
+      "locked": "3.1.5",
+      "installed": "3.1.5",
+      "required_by": [],
+      "release": "https://pypi.org/project/openpyxl/3.1.5/",
+      "license_expression": null,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "openpyxl-3.1.5.dist-info/LICENCE.rst": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+      }
+    },
+    {
+      "name": "packaging",
+      "distribution": "packaging",
+      "group": "dev-transitive",
+      "locked": "26.4",
+      "installed": "26.4",
+      "required_by": [
+        "pytest"
+      ],
+      "release": "https://pypi.org/project/packaging/26.4/",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+      }
+    },
+    {
+      "name": "playwright",
+      "distribution": "playwright",
+      "group": "dev-direct",
+      "locked": "1.66.1",
+      "installed": "1.66.1",
+      "required_by": [],
+      "release": "https://pypi.org/project/playwright/1.66.1/",
+      "license_expression": "Apache-2.0",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "playwright-1.66.1.dist-info/licenses/LICENSE": "7fab1461b41970ff376f1c9303a637076bfaaeb71cd12dd3a1c44aaf59a1a2b9",
+        "playwright/driver/LICENSE": "3beb78cf1cf99561e707dca09955f16a08daa91fa38a4f13860dd04311f75042",
+        "playwright/driver/package/LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "playwright/driver/package/NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+        "playwright/driver/package/ThirdPartyNotices.txt": "a549d329bad8806fe279f0ecae0fc0270dec7e7c2dc8ec10f90e394f7c32b144",
+        "playwright/driver/package/lib/serverRegistry.js.LICENSE": "3098a6efcbc11752cbdf6075fa65480f5470f78c8d981fab9c0796dc9a41cefe",
+        "playwright/driver/package/lib/utilsBundle.js.LICENSE": "028005f9a80aa21866d959a6feca478bdf4d3563e773641196dcfc84917aef4f",
+        "playwright/driver/package/lib/webp_codec.LICENSE": "995c7ee35aceb7666829b7a501ca89c0864e12b493c1174b155774ab1e03d831"
+      }
+    },
+    {
+      "name": "pluggy",
+      "distribution": "pluggy",
+      "group": "dev-transitive",
+      "locked": "1.7.0",
+      "installed": "1.7.0",
+      "required_by": [
+        "pytest"
+      ],
+      "release": "https://pypi.org/project/pluggy/1.7.0/",
+      "license_expression": null,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "pluggy-1.7.0.dist-info/licenses/LICENSE": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+      }
+    },
+    {
+      "name": "pygments",
+      "distribution": "Pygments",
+      "group": "dev-transitive",
+      "locked": "2.21.1",
+      "installed": "2.21.1",
+      "required_by": [
+        "pytest"
+      ],
+      "release": "https://pypi.org/project/pygments/2.21.1/",
+      "license_expression": "BSD-2-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "pygments-2.21.1.dist-info/licenses/AUTHORS": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f",
+        "pygments-2.21.1.dist-info/licenses/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+      }
+    },
+    {
+      "name": "pytest",
+      "distribution": "pytest",
+      "group": "dev-direct",
+      "locked": "9.2.0",
+      "installed": "9.2.0",
+      "required_by": [],
+      "release": "https://pypi.org/project/pytest/9.2.0/",
+      "license_expression": "MIT",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "pytest-9.2.0.dist-info/licenses/LICENSE": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+      }
+    },
+    {
+      "name": "pyyaml",
+      "distribution": "PyYAML",
+      "group": "dev-direct",
+      "locked": "6.0.5",
+      "installed": "6.0.5",
+      "required_by": [],
+      "release": "https://pypi.org/project/pyyaml/6.0.5/",
+      "license_expression": null,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices_sha256": {
+        "pyyaml-6.0.5.dist-info/licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+      }
+    },
+    {
+      "name": "ruff",
+      "distribution": "ruff",
+      "group": "dev-direct",
+      "locked": "0.17.8",
+      "installed": "0.17.8",
+      "required_by": [],
+      "release": "https://pypi.org/project/ruff/0.17.8/",
+      "license_expression": "MIT",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "ruff-0.17.8.dist-info/licenses/LICENSE": "f8cefa12192e013795946d1156753043cf70aeaf21995c2e0679e6abb7bed54e"
+      }
+    },
+    {
+      "name": "tzdata",
+      "distribution": "tzdata",
+      "group": "runtime-direct",
+      "locked": "2026.6",
+      "installed": "2026.6",
+      "required_by": [
+        "tzlocal"
+      ],
+      "release": "https://pypi.org/project/tzdata/2026.6/",
+      "license_expression": null,
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "notices_sha256": {
+        "tzdata-2026.6.dist-info/licenses/LICENSE": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+        "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      }
+    },
+    {
+      "name": "tzlocal",
+      "distribution": "tzlocal",
+      "group": "runtime-transitive",
+      "locked": "5.4.5",
+      "installed": "5.4.5",
+      "required_by": [
+        "apscheduler"
+      ],
+      "release": "https://pypi.org/project/tzlocal/5.4.5/",
+      "license_expression": "MIT",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "tzlocal-5.4.5.dist-info/licenses/LICENSE.txt": "d99ab209aeb16aad2c25c90ffd83c1a981e290ffff76a420a2ab03e03f041b8c"
+      }
+    },
+    {
+      "name": "waitress",
+      "distribution": "waitress",
+      "group": "runtime-direct",
+      "locked": "3.0.2",
+      "installed": "3.0.2",
+      "required_by": [],
+      "release": "https://pypi.org/project/waitress/3.0.2/",
+      "license_expression": null,
+      "license": "ZPL 2.1",
+      "license_classifiers": [
+        "License :: OSI Approved :: Zope Public License"
+      ],
+      "notices_sha256": {
+        "waitress-3.0.2.dist-info/LICENSE.txt": "3e671db11df687516cc1db5b3d65e4aa383eaca3c20cea3faf53a0f7335d0a3c"
+      }
+    },
+    {
+      "name": "werkzeug",
+      "distribution": "Werkzeug",
+      "group": "runtime-transitive",
+      "locked": "3.1.9",
+      "installed": "3.1.9",
+      "required_by": [
+        "flask"
+      ],
+      "release": "https://pypi.org/project/werkzeug/3.1.9/",
+      "license_expression": "BSD-3-Clause",
+      "license": null,
+      "license_classifiers": [],
+      "notices_sha256": {
+        "werkzeug-3.1.9.dist-info/licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b",
+        "werkzeug/debug/shared/ICON_LICENSE.md": "0e103a6358149792707e0d0d14df518f8556213b7cb54c7422f7467f4bb1f7eb"
+      }
+    },
+    {
+      "name": "xlrd",
+      "distribution": "xlrd",
+      "group": "runtime-direct",
+      "locked": "2.0.2",
+      "installed": "2.0.2",
+      "required_by": [],
+      "release": "https://pypi.org/project/xlrd/2.0.2/",
+      "license_expression": null,
+      "license": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices_sha256": {
+        "xlrd-2.0.2.dist-info/LICENSE": "b5a5dbce60265e305a815a6cb83ed07f24519d8ba644f2a307994488bced8815"
+      }
+    }
+  ],
+  "notice_count_with_python": 41,
+  "python_notices_sha256": "1647bc1ec67111814c3fa8ec12beabe309ebbe4ef2465dd346d2e8af15462e2f",
+  "web_versions": {
+    "echarts": "6.0.0",
+    "lucide": "0.468.0"
+  },
+  "web_files_sha256": {
+    "echarts.min.js": "baa8dfe7e1d9336b98e8986ba7e20ea15e7cdbea1ef42a59d59478632fa45a1d",
+    "echarts-LICENSE.txt": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+    "echarts-NOTICE.txt": "dc0d9176413c3d96d0ac40b39b1dbb11e3043b7b010be560f5dfe66bd3774ae1",
+    "licenses/LICENSE-d3": "e1211892da0b0e0585b7aebe8f98c1274fba15bafe47fa1f4ee8a7a502c06304",
+    "licenses/LICENSE-zrender": "a681e9d183c72b4af4856935893805eb48c08f0f5a3f260203db7444c20fb98a",
+    "lucide.min.js": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e",
+    "lucide-LICENSE.txt": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+    "licenses/LICENSE-feather": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+  },
+  "skill_files_sha256": {
+    "skills/NOTICE.md": "94bd40cc9ef45818e504f4ab19c4243c4d04436b69045390f7538aad4b741b0c",
+    "skills/chart-review/SKILL.md": "a29d6d68f2858451ac408fcd70f9d7a4adad3f7755277b351e9b9aa3318d9e09",
+    "skills/etf-daily/SKILL.md": "cbe01e5ccccd78d5b40c70a12c9ddfdc13b2f965a8beb6ebef154f28960b4858",
+    "skills/plan-compare/SKILL.md": "e82ff415b819d72d86611c01bd1cab44b0cdfa3c5e511318eb099ff4c52d2b84"
+  }
+}

@@ -1,0 +1,4 @@
+market,kind,code,share,name,date,open,high,low,close,volume,adjustment,available_date,can_buy
+OTHER,ETF,DEMO01,,虚拟价格样例,2025-01-02,1.000,1.050,0.920,1.020,10000,raw,2025-01-02,1
+OTHER,ETF,DEMO01,,虚拟价格样例,2025-01-03,1.020,1.060,1.010,1.030,12000,raw,2025-01-03,1
+OTHER,ETF,DEMO01,,虚拟价格样例,2025-01-06,1.030,1.050,0.990,1.010,13000,raw,2025-01-06,1

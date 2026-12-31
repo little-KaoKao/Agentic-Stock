@@ -1,0 +1,304 @@
+{
+  "000016": {
+    "fetched": "2026-12-27T01:58:37+08:00",
+    "name": "上证50指数",
+    "published": "2004-01-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000016"
+  },
+  "000300": {
+    "fetched": "2026-12-27T01:58:38+08:00",
+    "name": "沪深300指数",
+    "published": "2005-04-08",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000300"
+  },
+  "000812": {
+    "fetched": "2026-12-27T03:40:28+08:00",
+    "name": "中证细分机械设备产业主题指数",
+    "published": "2012-04-11",
+    "sha256": "66c90fe5622d298e1e14c965ce8ae8b538d4929e08421cf990f99930d377a17e",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000812"
+  },
+  "000903": {
+    "fetched": "2026-12-27T03:39:34+08:00",
+    "name": "中证A100指数",
+    "original_published": "2006-05-29",
+    "published": "2024-10-28",
+    "rename": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-10-28/561200_20241028_Y5OF.pdf",
+    "sha256": "9258f89e41c111aaf9929b3fe635528a8c9f06ecf2c92012adb81ee5f3915304",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000903"
+  },
+  "000905": {
+    "fetched": "2026-12-27T01:58:39+08:00",
+    "name": "中证小盘500指数",
+    "published": "2007-01-15",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000905"
+  },
+  "000914": {
+    "fetched": "2026-12-27T01:58:40+08:00",
+    "name": "沪深300金融地产指数",
+    "published": "2007-07-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000914"
+  },
+  "000922": {
+    "fetched": "2026-12-27T01:58:41+08:00",
+    "name": "中证红利指数",
+    "published": "2008-05-26",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000922"
+  },
+  "000928": {
+    "fetched": "2026-12-27T01:58:41+08:00",
+    "name": "中证能源指数",
+    "published": "2009-07-03",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000928"
+  },
+  "000933": {
+    "fetched": "2026-12-27T01:58:42+08:00",
+    "name": "中证医药卫生指数",
+    "published": "2009-07-03",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000933"
+  },
+  "000936": {
+    "fetched": "2026-12-27T01:58:43+08:00",
+    "name": "中证通信服务指数",
+    "published": "2009-07-03",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000936"
+  },
+  "000948": {
+    "fetched": "2026-12-27T01:58:44+08:00",
+    "name": "中证内地地产主题指数",
+    "published": "2009-10-28",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000948"
+  },
+  "000986": {
+    "fetched": "2026-12-27T01:58:45+08:00",
+    "name": "中证全指能源指数",
+    "published": "2011-08-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000986"
+  },
+  "000987": {
+    "fetched": "2026-12-27T01:58:45+08:00",
+    "name": "中证全指原材料指数",
+    "published": "2011-08-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000987"
+  },
+  "000991": {
+    "fetched": "2026-12-27T01:58:46+08:00",
+    "name": "中证全指医药卫生指数",
+    "published": "2011-08-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000991"
+  },
+  "000992": {
+    "fetched": "2026-12-27T01:58:47+08:00",
+    "name": "中证全指金融地产指数",
+    "published": "2011-08-02",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000992"
+  },
+  "399438": {
+    "fetched": "2026-12-27T03:40:42+08:00",
+    "name": "国证绿色电力指数",
+    "published": "2014-12-30",
+    "sha256": "20f80fa2074d9986593819e75a4e2b308b52ef5885c7806686fcc28a09bbdd89",
+    "source": "https://www.cnindex.com.cn/html2pdf/preview/jj_399438.pdf"
+  },
+  "399975": {
+    "fetched": "2026-12-27T03:40:26+08:00",
+    "name": "中证全指证券公司指数",
+    "published": "2013-07-15",
+    "sha256": "e616f1389e062bb78fab89c24ae80a8a210a3fa015ddfb9f467bb91df9168f32",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/399975"
+  },
+  "930604": {
+    "fetched": "2026-12-27T01:58:49+08:00",
+    "name": "中证海外中国互联网30指数",
+    "published": "2015-03-23",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930604"
+  },
+  "930614": {
+    "fetched": "2026-12-27T01:58:50+08:00",
+    "name": "中证环保产业50指数",
+    "published": "2015-04-07",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930614"
+  },
+  "930625": {
+    "fetched": "2026-12-27T03:39:35+08:00",
+    "name": "中证沪港深互联网指数",
+    "published": "2015-04-21",
+    "sha256": "88ad987d5048b244c8fb798e388e45edc2a4d2fd6e7c32fd84b2edce3d58f950",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930625"
+  },
+  "930652": {
+    "fetched": "2026-12-27T01:58:51+08:00",
+    "name": "中证电子指数",
+    "published": "2015-06-05",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930652"
+  },
+  "930653": {
+    "fetched": "2026-12-27T01:58:52+08:00",
+    "name": "中证食品饮料指数",
+    "published": "2015-06-05",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930653"
+  },
+  "930708": {
+    "fetched": "2026-12-27T01:58:53+08:00",
+    "name": "中证有色金属指数",
+    "published": "2015-07-13",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930708"
+  },
+  "930725": {
+    "fetched": "2026-12-27T01:58:53+08:00",
+    "name": "中证车联网主题指数",
+    "published": "2015-08-05",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930725"
+  },
+  "930821": {
+    "fetched": "2026-12-27T01:58:54+08:00",
+    "name": "中证虚拟现实主题指数",
+    "published": "2016-05-11",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930821"
+  },
+  "930839": {
+    "fetched": "2026-12-27T01:58:55+08:00",
+    "name": "中证港股通高股息精选指数",
+    "published": "2016-06-08",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930839"
+  },
+  "930865": {
+    "fetched": "2026-12-27T01:58:56+08:00",
+    "name": "中证5年期地方政府债指数",
+    "published": "2016-07-19",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930865"
+  },
+  "930903": {
+    "fetched": "2026-12-27T03:40:25+08:00",
+    "name": "中证A股指数",
+    "published": "2016-10-18",
+    "sha256": "dcba393d91789211695c4389e31a7c1ce438854b2bb93723f91f8f74351ac0b1",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930903"
+  },
+  "930957": {
+    "fetched": "2026-12-27T01:58:57+08:00",
+    "name": "中证港股通中国100指数",
+    "published": "2017-06-23",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/930957"
+  },
+  "931009": {
+    "fetched": "2026-12-27T03:40:26+08:00",
+    "name": "中证全指建筑材料指数",
+    "published": "2013-07-15",
+    "sha256": "b0df4364c6482ab3dd8162258417abe13072f9a986d2054c9b7bc92ea8089f88",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931009"
+  },
+  "931132": {
+    "fetched": "2026-12-27T01:58:57+08:00",
+    "name": "中证诚通央企红利指数",
+    "published": "2023-05-04",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931132"
+  },
+  "931161": {
+    "fetched": "2026-12-27T01:58:59+08:00",
+    "name": "中证0-4年期地方政府债指数",
+    "published": "2019-04-25",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931161"
+  },
+  "931265": {
+    "fetched": "2026-12-27T01:58:59+08:00",
+    "name": "中证民企300指数",
+    "published": "2019-11-15",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931265"
+  },
+  "931271": {
+    "fetched": "2026-12-27T01:59:00+08:00",
+    "name": "中证通信设备主题指数",
+    "published": "2012-12-21",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931271"
+  },
+  "931380": {
+    "fetched": "2026-12-27T01:59:01+08:00",
+    "name": "中证科技50指数",
+    "published": "2019-11-25",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931380"
+  },
+  "931393": {
+    "fetched": "2026-12-27T01:59:02+08:00",
+    "name": "中证湖北新旧动能转换指数",
+    "published": "2020-02-04",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931393"
+  },
+  "931406": {
+    "fetched": "2026-12-27T01:59:03+08:00",
+    "name": "中证5G产业50指数",
+    "published": "2020-02-20",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931406"
+  },
+  "931409": {
+    "fetched": "2026-12-27T03:39:36+08:00",
+    "name": "中证沪港深创新药产业指数",
+    "published": "2020-02-20",
+    "sha256": "09e3a6538654293a913de3c5501049465e63983dd36029ab78ba2b157f74a484",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931409"
+  },
+  "931455": {
+    "fetched": "2026-12-27T01:59:04+08:00",
+    "name": "中证港股通消费主题人民币指数",
+    "published": "2020-03-06",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931455"
+  },
+  "931468": {
+    "fetched": "2026-12-27T01:58:26+08:00",
+    "name": "中证红利质量指数",
+    "published": "2020-05-21",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931468"
+  },
+  "931470": {
+    "fetched": "2026-12-27T03:39:35+08:00",
+    "name": "中证沪港深云计算产业指数",
+    "published": "2020-04-21",
+    "sha256": "acaecd78b36754872b1525b687de62ed497b7077876f3ada4933cf36e7379c7c",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931470"
+  },
+  "931480": {
+    "fetched": "2026-12-27T01:59:06+08:00",
+    "name": "中证线上消费主题指数",
+    "published": "2020-05-06",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931480"
+  },
+  "931481": {
+    "fetched": "2026-12-27T01:59:07+08:00",
+    "name": "中证沪港深线上消费主题指数",
+    "published": "2020-05-06",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931481"
+  },
+  "931495": {
+    "fetched": "2026-12-27T01:59:08+08:00",
+    "name": "中证工业互联网主题指数",
+    "published": "2020-07-08",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931495"
+  },
+  "931524": {
+    "fetched": "2026-12-27T03:39:36+08:00",
+    "name": "中证沪港深科技龙头指数",
+    "published": "2020-07-16",
+    "sha256": "0a7f09ef2cb305c9d5efd85623f6ac78c775b79faee20b4376626b16290ac234",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/931524"
+  },
+  "980018": {
+    "fetched": "2026-12-27T03:39:36+08:00",
+    "name": "国证商用卫星通信产业指数",
+    "published": "2023-10-24",
+    "sha256": "9edf0f82724f1666ff3c8d614eac85766065483b054d62b19123befb8f2c1f58",
+    "source": "https://www.cnindex.com.cn/zh_information/notices_news/2023/202310/P020231020656795026395.pdf"
+  },
+  "H11052": {
+    "fetched": "2026-12-27T03:40:25+08:00",
+    "name": "中证智能电动汽车指数",
+    "published": "2009-07-22",
+    "sha256": "34f67374ae1525758ca556598bd6e66f4ce97d6525c1ecb3ded96317a16f240b",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/H11052"
+  },
+  "H30590": {
+    "fetched": "2026-12-27T01:58:26+08:00",
+    "name": "中证机器人指数",
+    "published": "2015-02-10",
+    "source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/H30590"
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "code": "510500",
+    "effective": "2026-07-29",
+    "fetched": "2026-12-27T05:19:15+08:00",
+    "full_name": "中证500交易型开放式指数证券投资基金",
+    "index": "中证小盘500指数",
+    "index_code": "000905",
+    "index_evidence_sha256": "29bbc5ab7081e7c50efbac91062224810b908ead05448316b96e6441c77a2efb",
+    "index_name_source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000905",
+    "locator": "更名公告第1页核对代码、全称、变更前后扩位简称及日期。产品资料概要第1页核对基金简称。概要第2页核对标的指数。",
+    "market": "SH",
+    "name": "南方中证500ETF",
+    "name_effective": "2026-03-23",
+    "nav_name": "中证500ETF南方",
+    "old_expanded_name": "中证500ETF",
+    "published": "2026-03-20",
+    "raw_index_label": "中证500指数",
+    "raw_name": "500ETF",
+    "sha256": "80f5b24f33f2f0abd816d182a7098d9a54fbea75d3fe7986dde980099625b6f3",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/510500_20260320_7GN7.pdf",
+    "summary_evidence": {
+      "page": 1,
+      "published": "2026-07-29",
+      "sha256": "7e750c5141c3fe8d02b4b52621b4f86427ccf4fe01ed0ea5b95ab484c5de1863",
+      "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-07-29/510500_20260729_2H5C.pdf"
+    },
+    "target_evidence": {
+      "page": 2,
+      "published": "2026-07-29",
+      "sha256": "7e750c5141c3fe8d02b4b52621b4f86427ccf4fe01ed0ea5b95ab484c5de1863",
+      "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-07-29/510500_20260729_2H5C.pdf"
+    }
+  },
+  {
+    "code": "510880",
+    "effective": "2026-06-19",
+    "fetched": "2026-12-27T05:19:32+08:00",
+    "full_name": "上证红利交易型开放式指数证券投资基金",
+    "index": "上证红利指数",
+    "index_code": "000015",
+    "index_evidence_sha256": "880957b48553ae517bae87f025a5874be542cd5a253db2fff5a89c2c6492edbc",
+    "index_name_source": "https://www.csindex.com.cn/csindex-home/indexInfo/index-basic-info/000015",
+    "locator": "更名公告第1页核对代码、全称、变更前后扩位简称及日期。产品资料概要第1页核对基金简称。基金合同第41页核对标的指数。",
+    "market": "SH",
+    "name": "华泰柏瑞上证红利ETF",
+    "name_effective": "2026-01-28",
+    "nav_name": "红利ETF华泰柏瑞",
+    "old_expanded_name": "红利ETF",
+    "published": "2026-01-27",
+    "raw_index_label": "上证红利指数",
+    "raw_name": "红利ETF",
+    "sha256": "60735548e98fc52871e4ed8df92295a7af62cb1b69ebb7d9b2e38c5ec84bb5bb",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-27/510880_20260127_MB6M.pdf",
+    "summary_evidence": {
+      "page": 1,
+      "published": "2026-06-19",
+      "sha256": "88b104d387b2a2bc28988a3edb0da600d2333bbfbc59c29cc0fa28130376d669",
+      "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-19/510880_20260619_Q8N2.pdf"
+    },
+    "target_evidence": {
+      "page": 41,
+      "published": "2026-02-06",
+      "sha256": "eee197ab306788914d4e1dd98666e3e18bb8122888d252f084dc4b779f104a97",
+      "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-06/510880_20260206_56VB.pdf"
+    }
+  }
+]

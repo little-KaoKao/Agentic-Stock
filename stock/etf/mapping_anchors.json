@@ -1,0 +1,83 @@
+[
+  {
+    "market": "SH",
+    "code": "510300",
+    "effective": "2024-03-29",
+    "index_code": "000300",
+    "index": "沪深300指数",
+    "name": "沪深300ETF华泰柏瑞",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-03-29/510300_20240329_7DBJ.pdf"
+  },
+  {
+    "market": "SH",
+    "code": "510330",
+    "effective": "2026-05-29",
+    "index_code": "000300",
+    "index": "沪深300指数",
+    "name": "沪深300ETF华夏",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-05-29/510330_20260529_K795.pdf"
+  },
+  {
+    "market": "SH",
+    "code": "515180",
+    "effective": "2026-05-19",
+    "index_code": "000922",
+    "index": "中证红利指数",
+    "name": "红利ETF易方达",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-05-19/515180_20260519_2IAI.pdf"
+  },
+  {
+    "market": "SH",
+    "code": "515460",
+    "effective": "2026-04-01",
+    "index_code": "932315",
+    "index": "中证全指红利质量指数",
+    "name": "红利质量ETF南方",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-04-01/515460_20260401_D7QM.pdf"
+  },
+  {
+    "market": "SH",
+    "code": "588060",
+    "effective": "2026-11-20",
+    "index_code": "000688",
+    "index": "上证科创板50成份指数",
+    "name": "科创50ETF广发",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-20/588060_20261120_FMA0.pdf"
+  },
+  {
+    "market": "SH",
+    "code": "588170",
+    "effective": "2026-08-31",
+    "index_code": "950125",
+    "index": "上证科创板半导体材料设备主题指数",
+    "name": "科创半导体ETF华夏",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-31/588170_20260831_ADJ2.pdf"
+  },
+  {
+    "market": "SZ",
+    "code": "159758",
+    "effective": "2026-03-23",
+    "index_code": "931468",
+    "index": "中证红利质量指数",
+    "name": "红利质量ETF华夏",
+    "source": "https://www.chinaamc.com/upload/resources/file/2026/03/23/58e628520a0e417791a0d355508e080b.pdf"
+  },
+  {
+    "market": "SZ",
+    "code": "159770",
+    "effective": "2023-01-20",
+    "index_code": "H30590",
+    "index": "中证机器人指数",
+    "name": "机器人ETF天弘",
+    "source": "https://disc.static.szse.cn/disc/disk03/finalpage/2023-01-20/021fef1c-d0de-4302-bbd3-664af623c241.PDF"
+  },
+  {
+    "market": "SZ",
+    "code": "159915",
+    "effective": "2026-08-11",
+    "index_code": "399006",
+    "index": "创业板指",
+    "name": "创业板ETF易方达",
+    "source": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-11/52fd60bf-a827-4ebb-a46e-c7249227855e.PDF"
+  }
+]

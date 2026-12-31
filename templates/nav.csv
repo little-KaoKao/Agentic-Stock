@@ -1,0 +1,5 @@
+market,kind,code,share,name,date,open,high,low,close,volume,adjustment,available_date,can_buy
+OF,FUND,990001,A,虚拟净值样例A,2025-01-02,,,,1.0000,,nav,2025-01-03,1
+OF,FUND,990001,A,虚拟净值样例A,2025-01-03,,,,1.0300,,nav,2025-01-06,1
+OF,FUND,990001,A,虚拟净值样例A,2025-01-06,,,,0.9800,,nav,2025-01-07,0
+OF,FUND,990001,A,虚拟净值样例A,2025-01-07,,,,0.9900,,nav,2025-01-08,1

@@ -1,0 +1,29 @@
+[
+  {
+    "market": "SZ",
+    "code": "159538",
+    "published": "2026-07-17",
+    "effective": "2026-07-16",
+    "kind": "份额折算",
+    "source": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-07-17/8bdac02e-0812-4000-8448-cdfc3218f314.PDF",
+    "note": "2026 年 7 月 17 日的结果公告披露，7 月 16 日拆分后份额翻倍、单位净值减半。这是历史事件，不代表其他日期的份额变化原因。"
+  },
+  {
+    "market": "SZ",
+    "code": "159528",
+    "published": "2026-11-25",
+    "effective": "2026-11-30",
+    "kind": "终止上市",
+    "source": "https://www.szse.cn/disclosure/notice/fund/t20261125_624042.html",
+    "note": "深交所公告确认国企改革 ETF 富国自 11 月 30 日起终止上市，退出不记作清零。"
+  },
+  {
+    "market": "SZ",
+    "code": "159895",
+    "published": "2026-12-17",
+    "effective": "2026-12-22",
+    "kind": "终止上市",
+    "source": "https://www.szse.cn/disclosure/notice/fund/t20261217_624452.html",
+    "note": "深交所公告确认物联网 ETF 易方达在 12 月 22 日终止上市。12 月 21 日未见份额先记缺报，不把退出当清零。"
+  }
+]

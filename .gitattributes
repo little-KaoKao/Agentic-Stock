@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+/web/vendor/** -text
+/skills/** -text
+/evidence/licenses/** -text

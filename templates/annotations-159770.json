@@ -1,0 +1,22 @@
+{
+  "symbol": "SZ.ETF.159770.CASE",
+  "period": "day",
+  "drawings": [
+    {
+      "type": "line",
+      "created_asof": "2025-09-16",
+      "points": [
+        {"date": "2025-09-04", "price": 0.980},
+        {"date": "2025-09-11", "price": 1.044}
+      ]
+    },
+    {
+      "type": "zone",
+      "created_asof": "2025-09-16",
+      "points": [
+        {"date": "2025-07-23", "price": 0.908},
+        {"date": "2025-08-01", "price": 0.910}
+      ]
+    }
+  ]
+}
