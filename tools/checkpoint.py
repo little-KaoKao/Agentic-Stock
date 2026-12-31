@@ -40,6 +40,7 @@ DIRECTORIES = {
     "docs": ("*.md",),
     "templates": ("*.csv", "*.json"),
     "adapters/mcp": ("*.cmd", "*.py", "uv.lock", "pyproject.toml"),
+    "evidence": ("*.py", "README.md"),
     "evidence/licenses": ("*.txt", "*.json", "*.py"),
 }
 

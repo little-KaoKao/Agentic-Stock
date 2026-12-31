@@ -19,7 +19,7 @@ Agent方案记录/
 Agent对话记录/
 node_modules/
 
-# Only notices and their verification code belong in the public repository.
+# Keep new raw evidence private. Reviewed scripts and instructions are tracked explicitly.
 /evidence/*
 !/evidence/licenses/
 /evidence/licenses/*
@@ -40,3 +40,7 @@ node_modules/
 *.zip
 *.m4a
 *.mp4
+/换机交接/
+*.7z
+*.7z.*
+解压密钥.txt
